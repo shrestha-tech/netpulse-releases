@@ -21,6 +21,10 @@ Requires **Android 10 or newer**.
 
 Each release lists the SHA-256 checksum of its APK, so you can check the download.
 
+| Version | File | SHA-256 |
+| --- | --- | --- |
+| 0.3.0 | NetPulse-v0.3.0.apk | `769b5468f555f3bed5e6103c46a47b0410e3c5bc271650cf982835a83dbeba30` |
+
 ## Privacy
 
 No accounts, ads, analytics or crash reporting. Usage data stays on your phone. The only traffic NetPulse creates is the speed test you start, against speed.cloudflare.com. See [PRIVACY.md](PRIVACY.md).
