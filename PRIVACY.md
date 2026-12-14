@@ -1,6 +1,6 @@
 # NetPulse privacy policy
 
-_Last updated: 14 December 2026_
+_Last updated: 15 December 2026_
 
 NetPulse is a network speed and data usage app. It is built to keep your data on your phone.
 
@@ -18,7 +18,12 @@ Daily usage totals per app and your speed test results, in a private database on
 
 NetPulse has no accounts, ads, analytics or crash reporting, and never uploads your usage data.
 
-The only network traffic NetPulse creates itself is the speed test, and only when you start one. The test downloads and uploads random data to Cloudflare's speed test service (speed.cloudflare.com). Like any web request, Cloudflare receives your IP address while the test runs. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
+The only network traffic NetPulse creates itself is the speed test, and only when you start one:
+
+- **Automatic** (the default) sends random test data to Cloudflare's speed test service (speed.cloudflare.com) and asks it which data centre answered. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
+- If you choose a server in another country, NetPulse downloads the public server list from librespeed.org (cached for a day) and runs the test against the server you picked. Those servers are run by independent sponsors named in the list.
+
+Like any web request, the server you test against receives your IP address while the test runs. No other information is sent.
 
 ## Contact
 
