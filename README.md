@@ -23,7 +23,7 @@ Requires **Android 10 or newer**.
 
 ## Install
 
-1. Open [Releases](https://github.com/sujansaresta/netpulse-releases/releases/latest) on your phone and download the `.apk` file.
+1. Open [Releases](https://github.com/shrestha-tech/netpulse-releases/releases/latest) on your phone and download the `.apk` file.
 2. Open it. If Android asks, allow your browser or file manager to **install unknown apps**.
 3. On first run, grant **Usage access** when asked, so NetPulse can show per-app usage.
 
@@ -41,4 +41,4 @@ No accounts, ads, analytics or crash reporting. Usage data stays on your phone. 
 
 ## Feedback
 
-Open an [issue](https://github.com/sujansaresta/netpulse-releases/issues).
+Open an [issue](https://github.com/shrestha-tech/netpulse-releases/issues).

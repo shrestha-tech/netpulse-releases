@@ -27,4 +27,4 @@ Like any web request, the server you test against receives your IP address while
 
 ## Contact
 
-Questions: open an issue at https://github.com/sujansaresta/netpulse-releases/issues.
+Questions: open an issue at https://github.com/shrestha-tech/netpulse-releases/issues.
